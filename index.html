@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<meta property="og:title" content="A little something for you">
+<meta property="og:description" content="Open when you have a quiet minute.">
+<meta name="theme-color" content="#120a14">
+<title>For you</title>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="portrait" role="img" aria-label="Animated portrait drawn with text characters"></canvas>
+<div id="toast" hidden></div>
+<section id="intro" class="ui screen">
+  <h1 id="hello"></h1><p id="introText"></p>
+  <button id="open">Open your surprise</button>
+</section>
+<footer id="bar" class="ui" hidden>
+  <p id="caption"></p>
+  <div><button id="read">Read my letter</button> <button id="replay" class="quiet">Draw again</button></div>
+</footer>
+<button id="music" class="ui quiet" aria-pressed="false" hidden>Play music</button>
+<section id="letter" class="ui screen" role="dialog" aria-modal="true" hidden>
+  <article><h2 id="to"></h2><div id="body"></div><p id="sign"></p><button id="close" class="quiet">Back to you</button></article>
+</section>
+<noscript>Please turn on JavaScript to see your surprise.</noscript>
+<script src="config.js"></script>
+<script src="portrait.js"></script>
+<script src="photo.js"></script>
+<script src="animated-ascii.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
